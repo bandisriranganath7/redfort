@@ -1,0 +1,26 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color:bisque;
+    padding: 20px;
+    box-shadow: 0 2px 5px violet;
+}
+header{
+    font-family:sans-serif;
+    text-align:center;
+    background-color: white;
+    box-shadow: 0 2px 5px violet;
+}
+section{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(202,202,202);
+    box-shadow: 0 2px 5px black;
+    box-shadow: 0 2px 5px violet;
+}
+h3{
+    font-family: 'Times New Roman', Times, serif;
+    background-color:rgb(126, 126, 228);
+    box-shadow: 0 2px 5px violet;
+}
+p{
+    color:rgb(95, 72, 117)
+}
